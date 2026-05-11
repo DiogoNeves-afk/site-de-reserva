@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Site para Hotel</title>
+</head>
+<body>
+    <header>
+        <h1>Hotel Paraíso</h1>
+        <nav>
+            <a href="2index.html">Fale Conosco |</a>
+            <a href="2index.html">Quem somos nós |</a>
+            <a href="2index.html"> Dúvidas |</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <table border="1" cellpadding="10" cellspacing="1" width="100%">
+                <thead>
+                    <caption>Quartos </caption>
+                    <tr>
+                        <th>Quarto Simples</th>
+                        <th>Quarto de Luxo</th>
+                        <th>Quarto Imperial</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ideal para quem busca funcionalidade sem abrir mão do bem-estar. O nosso Quarto Standard oferece um ambiente clean e acolhedor, perfeito para viajantes a negócios ou casais que desejam uma base estratégica na cidade.</td>
+                        <td>Eleve sua experiência em um ambiente desenhado para o relaxamento total. Com decoração contemporânea e toques de sofisticação, a Suíte Luxo oferece uma vista privilegiada e mimos exclusivos que transformam uma simples noite em uma memória inesquecível.</td>
+                        <td>Onde a história e a exclusividade se encontram. A Suíte Imperial é a nossa joia da coroa, oferecendo amplos ambientes divididos entre área social e privativa. Com mobiliário clássico e serviços personalizados, este é o refúgio para quem exige apenas o extraordinário.</td>
+                    </tr>
+                    <tr>
+                        <td>Capacidade para até 2 pessoas</td>
+                        <td>Capacidade para até 3 pessoas</td>
+                        <td>Capacidade para até 4 pessoas</td>
+                    </tr>
+                    <tr>
+                        <td>Preço por noite R$60,00</td>
+                        <td>Preço por noite R$100,00</td>
+                        <td>Preço por noite R$170,00</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="data">
+                                <input type="date" id="data" />
+                            </label>
+                        </td>
+                        <td>
+                            <label for="data">
+                                <input type="date" id="data" />
+                            </label>
+                        </td>
+                        <td>
+                            <label for="data">
+                                <input type="date" id="data" />
+                            </label>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Informe seus dados</h2>
+            <form action="2index.html" method="post">
+                <label for="name">Nome</label>
+                <input id="name" type="text" name="name" placeholder="Name"/>
+            </form>
+
+            <form action="2index.html" method="post">
+                <label for="email">E-mail</label>
+                <input id="email" type="email" name="email" placeholder="e-mail"/>
+            </form>
+
+            <form action="2index.html" method="post">
+                <label for="date">Check-in</label>
+                <input id="date" type="date" name="date"/>
+                <label for="date">Check-out</label>
+                <input id="date" type="date" name="date"/>
+            </form>
+
+            <span>Selecione o tipo de Quarto</span><br/>
+            <select name="room" id="romm">
+                <option value="Quarto Simples">Quarto Simples</option>
+                <option value="Quarto Luxo">Quarto Luxo</option>
+                <option value="Quarto Imperial">Quarto Imperial</option>
+            </select>
+
+            <form action="2index.html" method="post">
+                <label for="hospedes">Numero de Hospedes</label>
+                <input id="hospedes" type="number" name="hospedes" min="1" max="4"/>
+                <p>
+                    <button type="submit">Enviar</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Endereco: Rua Jaime Cortesão</p>
+        <p>Contato: (21)9654-7618</p>
+    </footer>
+</body>
+</html>
